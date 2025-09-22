@@ -35,6 +35,7 @@ function searchItem(array,value){
 
 
 searchItem(laptop.ram, 4);
+searchItem(laptop.merk, "Asus");
 // readItem(laptop.speaker);
 // UpdateItem(laptop.ram,8,9);
 // laptop.merk.unshift("Dell", "Apple");
