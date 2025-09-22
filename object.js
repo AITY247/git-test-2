@@ -2,6 +2,7 @@ const laptop={
     merk: ["Asus","Lenovo","Axioo","Zyrex","HP"],
     memori:[128,256,512,1024],
     ram:[4,8,12,16,24,32],
+    penyimpanan:["ssd","hardisk","emmc"],
     speaker:["mono","stereo"],
 };
 
